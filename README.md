@@ -1,41 +1,103 @@
-# Olá, I'm Adonai Artur 
+<!-- ============ HEADER ============ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E4429,100:2EA043&height=220&section=header&text=Adonai%20Artur&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20%C3%97%20SOCIAL%20IMPACT%20%C3%97%20OPEN%20SOURCE&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Adonai Artur banner"/>
 
-###  High School Student | Full Stack Developer Junior | Social Impact Enthusiast
+<div align="center">
 
-Born and raised in **Recife, Brazil**, I’m a high schooler who decided not to wait for a degree to start solving problems. Build tools that help my community and provide digital solutions for those who are often left behind by technology. It´s my real focus!
+<a href="https://github.com/YOUR_USERNAME">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2EA043&center=true&vCenter=true&width=640&lines=Building+tech+for+the+people+tech+forgot;High+School+Student+%7C+Full+Stack+Developer;Secure+%26+scalable+platforms+with+purpose;Made+in+Recife%2C+Brazil+%F0%9F%87%A7%F0%9F%87%B7" alt="Typing intro"/>
+</a>
 
----
+## Olá, I'm Adonai 👋
 
-###  My Mission
-I don't just want to build "another social app." I want to use my all tech knowledge to create secure, scalable platforms that connect resources to people in need and make a great impact. My goal is to bridge the gap between high-end tech and social necessity.
+**A high schooler who decided not to wait for a degree to start solving problems.**
 
----
+I build tools that help my community and digital solutions for people who are often left behind by technology.
 
-###  Tech Stack
+<br/>
 
-**Frontend & Styling**
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+<a href="https://www.linkedin.com/in/adonai-artur-b43231372"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="mailto:adonaiautur852@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://img.shields.io/badge/Recife%2C%20PE-0D1117?style=for-the-badge&logo=googlemaps&logoColor=2EA043" alt="Recife, PE"/>
 
-**Backend & Database**
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JWT](https://img.shields.io/badge/-JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white)
+</div>
 
-**DevOps & Tools**
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E4429,100:2EA043&height=2" width="100%" alt=""/>
 
----
+<!-- ============ MISSION ============ -->
+### 🎯 My Mission
 
-###  Let's talk!
--  www.linkedin.com/in/adonai-artur-b43231372
--  [Email](mailto:adonaiautur852@gmail.com)
--  Based in Recife/PE, Brazil.
+> I don't want to build *"another social app."*
+> I want to use everything I know about tech to create **secure, scalable platforms that connect resources to people in need**, bridging the gap between high-end technology and social necessity.
+
+<!-- ============ CURRENTLY ============ -->
+### ⚡ Currently
+
+- 🎓 High school student in Recife, learning by building real things
+- 🧩 Building full stack apps with **React, Node.js, TypeScript and PostgreSQL**
+- 🔐 Focusing on security and authentication done right
+- 🐳 Getting deeper into **Docker** and **Linux** to ship reliably
+- 🤝 Open to collaborating on projects with real social impact
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E4429,100:2EA043&height=2" width="100%" alt=""/>
+
+<!-- ============ TECH STACK ============ -->
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**Frontend & Styling**<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,tailwind,react&theme=dark" alt="Frontend stack"/>
+
+**Backend & Database**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,prisma,postgres&theme=dark" alt="Backend stack"/>
+<img src="https://img.shields.io/badge/JWT-0D1117?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="48" alt="JWT"/>
+
+**DevOps & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github,vscode&theme=dark" alt="DevOps and tools"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E4429,100:2EA043&height=2" width="100%" alt=""/>
+
+<!-- ============ STATS (collapsible) ============ -->
+<details>
+<summary><b>📊 My GitHub stats</b></summary>
+<br/>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2EA043&fire=2EA043&currStreakLabel=2EA043" alt="GitHub streak"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=github_dark" height="170" alt="Top languages by repo"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=github_dark" height="170" alt="Top languages by commit"/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=2EA043&style=flat-square" alt="Profile views"/>
+
+</div>
+</details>
+
+<details>
+<summary><b>🌱 More about me</b></summary>
+<br/>
+
+- 🇧🇷 Born and raised in **Recife, Pernambuco**
+- 💡 I learn best by building: every project starts from a real problem
+- 🗣️ Ask me about **TypeScript, APIs, Prisma or databases**
+- 📫 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/adonai-artur-b43231372) or [email](mailto:adonaiautur852@gmail.com)
+
+</details>
+
+<br/>
+
+<!-- ============ PHILOSOPHY ============ -->
+<div align="center">
+
+### 💭 Philosophy
+
+*"Technology is only as good as the lives it reaches."*
+
+</div>
+
+<!-- ============ FOOTER ============ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA043,50:0E4429,100:0D1117&height=120&section=footer" width="100%" alt=""/>
