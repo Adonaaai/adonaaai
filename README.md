@@ -2,12 +2,12 @@
 
 ###  High School Student | Full Stack Developer Junior | Social Impact Enthusiast
 
-Born and raised in **Recife, Brazil 🇧🇷**, I’m a high schooler who decided not to wait for a degree to start solving problems. Build tools that help my community and provide digital solutions for those who are often left behind by technology. It´s my real focus!
+Born and raised in **Recife, Brazil**, I’m a high schooler who decided not to wait for a degree to start solving problems. Build tools that help my community and provide digital solutions for those who are often left behind by technology. It´s my real focus!
 
 ---
 
 ###  My Mission
-I don't just want to build "another social app." I want to use my all tech knowledge to create secure, scalable platforms that connect resources to people in need. My goal is to bridge the gap between high-end tech and social necessity.
+I don't just want to build "another social app." I want to use my all tech knowledge to create secure, scalable platforms that connect resources to people in need and make a great impact. My goal is to bridge the gap between high-end tech and social necessity.
 
 ---
 
