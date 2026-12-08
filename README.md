@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E4429,100:2EA043&height=220&section=header&text=Adonai%20Artur&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20%C3%97%20SOCIAL%20IMPACT%20%C3%97%20INNOVATION&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Adonai Artur banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E4429,100:2EA043&height=220&section=header&text=Adonai%20Castro&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20%C3%97%20SOCIAL%20IMPACT%20%C3%97%20INNOVATION&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Adonai Castrobanner"/>
 
 <div align="center">
 
@@ -14,7 +14,7 @@ I build tools that help my community and digital solutions for people who are of
 
 <br/>
 
-<a href="https://www.linkedin.com/in/adonai-artur-b43231372"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/adonai-Castro-b43231372"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
 <a href="mailto:adonaiautur852@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
 <a href="https://github.com/adonaaai"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://img.shields.io/badge/Recife%2C%20PE-0D1117?style=for-the-badge&logo=googlemaps&logoColor=2EA043" alt="Recife, PE"/>
