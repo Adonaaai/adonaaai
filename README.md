@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E4429,100:2EA043&height=220&section=header&text=Adonai%20Artur&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20%C3%97%20SOCIAL%20IMPACT%20%C3%97%20OPEN%20SOURCE&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Adonai Artur banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E4429,100:2EA043&height=220&section=header&text=Adonai%20Artur&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20%C3%97%20SOCIAL%20IMPACT%20%C3%97%20OINNOVATION&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Adonai Artur banner"/>
 
 <div align="center">
 
